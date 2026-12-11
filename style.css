@@ -1,0 +1,167 @@
+/* Mujtafa Karim — Personal Portfolio
+   Edit the content in index.html and customize these colors if desired. */
+
+:root {
+  --ink: #17211f;
+  --muted: #68736f;
+  --paper: #fbfaf7;
+  --soft: #f1f2ed;
+  --green: #b7d8c5;
+  --green-dark: #264c3d;
+  --line: #dfe4dd;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.65;
+}
+a { color: inherit; text-decoration: none; }
+.container { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 250, 247, .92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(223, 228, 221, .8);
+}
+.nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; }
+.logo { font: 800 1.55rem "Manrope", sans-serif; letter-spacing: -2px; }
+.logo span, h1 span, h2 span, .contact-section h2 span { color: #729e83; }
+.nav-links { display: flex; align-items: center; gap: 34px; color: #56615c; font-size: .88rem; }
+.nav-links a { transition: color .2s ease; }
+.nav-links a:hover { color: var(--green-dark); }
+.nav-links .nav-contact { border: 1px solid #cbd5cc; padding: 9px 17px; border-radius: 30px; color: var(--ink); }
+
+.hero { min-height: 610px; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 40px; padding-block: 80px; }
+.eyebrow { margin: 0 0 19px; color: #64816f; font-size: .72rem; font-weight: 700; letter-spacing: .16em; }
+.status-dot { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: #7da98d; vertical-align: 1px; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2 { font-family: "Manrope", sans-serif; letter-spacing: -.055em; }
+h1 { max-width: 650px; margin-bottom: 22px; font-size: clamp(3.3rem, 6vw, 5.4rem); line-height: 1.08; font-weight: 800; }
+h1 span { display: block; }
+.hero-description { max-width: 540px; color: var(--muted); font-size: 1.08rem; line-height: 1.85; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.button { display: inline-flex; align-items: center; gap: 18px; padding: 13px 20px; border-radius: 5px; font-size: .88rem; font-weight: 600; transition: transform .2s, background .2s; }
+.button:hover { transform: translateY(-2px); }
+.button-primary { color: white; background: var(--green-dark); }
+.button-primary:hover { background: #19392d; }
+.button-quiet { border: 1px solid var(--line); }
+.hero-note { margin-top: 45px; color: #89918c; font-size: .78rem; letter-spacing: .04em; }
+
+.hero-art { min-height: 390px; position: relative; display: grid; place-items: center; overflow: hidden; }
+.orbit { position: absolute; border: 1px solid #d9e2d9; border-radius: 50%; transform: rotate(-28deg); }
+.orbit-one { width: 330px; height: 230px; }
+.orbit-two { width: 250px; height: 360px; transform: rotate(48deg); border-color: #c9d9cc; }
+.orbit-core { width: 170px; height: 170px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #e4eee5; box-shadow: 0 20px 60px rgba(47, 83, 62, .12); }
+.core-symbol { color: #315d48; font: 4.5rem Georgia, serif; line-height: 1; }
+.core-label { margin-top: 5px; color: #5b7664; font-size: .56rem; font-weight: 700; letter-spacing: .15em; text-align: center; }
+.orbit-tag { position: absolute; padding: 7px 12px; border: 1px solid #dce5dc; border-radius: 30px; background: var(--paper); color: #64766a; font-size: .62rem; letter-spacing: .12em; }
+.tag-top { top: 45px; right: 45px; }
+.tag-bottom { bottom: 45px; left: 25px; }
+.spark { position: absolute; color: #7da98d; }
+.spark-one { top: 80px; left: 70px; font-size: 1.5rem; }
+.spark-two { right: 70px; bottom: 95px; font-size: 2rem; }
+
+.section { padding-block: 105px; }
+.section-soft { background: var(--soft); }
+.two-column { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; align-items: start; }
+h2 { margin-bottom: 0; font-size: clamp(2.35rem, 4vw, 3.45rem); line-height: 1.15; }
+.section-copy { max-width: 650px; color: #5e6964; font-size: 1rem; }
+.section-copy p + p { margin-top: 18px; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 55px; }
+.section-intro { max-width: 290px; margin-bottom: 5px; color: var(--muted); font-size: .92rem; }
+
+.timeline { max-width: 850px; margin-left: 10%; border-left: 1px solid #cbd8cc; }
+.timeline-item { position: relative; padding: 0 0 42px 42px; }
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-marker { position: absolute; top: 5px; left: -7px; width: 13px; height: 13px; border: 3px solid var(--paper); border-radius: 50%; background: #70977c; box-shadow: 0 0 0 1px #a9c1ad; }
+.timeline-date { color: #77927e; font-size: .68rem; font-weight: 700; letter-spacing: .14em; }
+.timeline-content h3 { margin: 8px 0 3px; font: 700 1.2rem "Manrope", sans-serif; letter-spacing: -.025em; }
+.timeline-content p { max-width: 650px; margin-bottom: 0; color: var(--muted); font-size: .91rem; }
+.timeline-content .institution { margin-bottom: 10px; color: #344d3e; font-weight: 600; }
+
+.section-dark { background: #172a23; color: white; }
+.eyebrow-light { color: #a6c9b1; }
+.section-dark h2 span { color: #a6c9b1; }
+.section-dark .section-intro { color: #b2c0b7; }
+.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.skill-card { min-height: 270px; padding: 28px; border: 1px solid rgba(218, 235, 221, .18); background: rgba(255,255,255,.035); }
+.skill-number { color: #9fc2a9; font-size: .72rem; letter-spacing: .12em; }
+.skill-card h3 { margin: 25px 0 16px; font: 700 1.25rem "Manrope", sans-serif; }
+.skill-card ul { margin: 0; padding-left: 17px; color: #c3cec6; font-size: .88rem; }
+.skill-card li { padding: 4px 0; }
+
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.project-card { padding: 20px; border: 1px solid var(--line); background: #fffefa; transition: transform .2s, box-shadow .2s; }
+.project-card:hover { transform: translateY(-5px); box-shadow: 0 16px 35px rgba(31, 51, 39, .07); }
+.project-topline { display: flex; justify-content: space-between; color: #789080; font-size: .65rem; font-weight: 700; letter-spacing: .12em; }
+.project-graphic { height: 150px; margin: 18px 0 22px; display: grid; place-items: center; background: #eaf0e9; color: #477158; }
+.project-graphic span { font: 700 3rem "Manrope", sans-serif; }
+.graphic-circuit { background: #edf0eb; }
+.graphic-ideas { background: #f1eee5; color: #8a805d; }
+.project-card h3 { margin-bottom: 9px; font: 700 1.12rem "Manrope", sans-serif; letter-spacing: -.03em; }
+.project-card p { min-height: 88px; margin-bottom: 18px; color: var(--muted); font-size: .86rem; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 7px; }
+.tag-list span { padding: 5px 9px; border-radius: 3px; background: #eef2ed; color: #55705e; font-size: .68rem; }
+.edit-note { margin: 22px 0 0; color: #858e88; font-size: .78rem; }
+
+.workshop-panel { display: flex; gap: 22px; padding: 28px; border: 1px solid #dce3db; background: rgba(255,255,255,.55); }
+.workshop-icon { flex: 0 0 45px; width: 45px; height: 45px; display: grid; place-items: center; border-radius: 50%; background: #dce9dc; color: #42664e; font-size: 1.25rem; }
+.workshop-panel h3 { margin: 0 0 9px; font: 700 1.15rem "Manrope", sans-serif; }
+.workshop-panel p { margin: 0; color: var(--muted); font-size: .9rem; }
+
+.contact-section { background: #203c30; color: white; }
+.contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.contact-section h2 { font-size: clamp(2.8rem, 5vw, 4.5rem); }
+.contact-description { max-width: 400px; margin-top: 22px; color: #c1d0c5; }
+.contact-section h2 span { color: #a6c9b1; }
+.contact-details { border-top: 1px solid rgba(255,255,255,.2); }
+.contact-details > * { display: block; position: relative; padding: 17px 30px 17px 0; border-bottom: 1px solid rgba(255,255,255,.2); color: #f0f5f0; font-size: .92rem; }
+.contact-details span { display: block; margin-bottom: 3px; color: #a9c5b0; font-size: .64rem; font-weight: 700; letter-spacing: .14em; }
+.contact-details b { position: absolute; right: 0; top: 25px; font-weight: 400; }
+
+.footer { padding-block: 22px; background: #172a23; color: #b6c4ba; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.footer .logo { color: white; font-size: 1.25rem; }
+.footer p { margin: 0; font-size: .76rem; }
+.back-top { font-size: .76rem; }
+
+@media (max-width: 800px) {
+  .nav-links { gap: 16px; }
+  .nav-links a { font-size: .78rem; }
+  .hero { min-height: auto; grid-template-columns: 1fr; padding-block: 75px 35px; }
+  .hero-art { min-height: 330px; }
+  .two-column, .contact-layout { grid-template-columns: 1fr; gap: 35px; }
+  .section-heading { align-items: start; flex-direction: column; gap: 14px; }
+  .skills-grid, .projects-grid { grid-template-columns: 1fr 1fr; }
+  .timeline { margin-left: 5%; }
+}
+@media (max-width: 560px) {
+  .container { width: min(100% - 34px, 1120px); }
+  .nav { min-height: 66px; }
+  .nav-links { gap: 12px; }
+  .nav-links a { font-size: .7rem; }
+  .nav-links a:nth-child(2), .nav-links a:nth-child(3) { display: none; }
+  .nav-links .nav-contact { padding: 7px 12px; }
+  .hero { padding-top: 65px; }
+  h1 { font-size: 3.2rem; }
+  .hero-art { min-height: 290px; }
+  .orbit-one { width: 270px; height: 190px; }
+  .orbit-two { width: 210px; height: 300px; }
+  .orbit-core { width: 145px; height: 145px; }
+  .section { padding-block: 75px; }
+  .skills-grid, .projects-grid { grid-template-columns: 1fr; }
+  .skill-card { min-height: auto; }
+  .project-card p { min-height: 0; }
+  .workshop-panel { padding: 20px; }
+  .footer-inner { flex-wrap: wrap; }
+  .footer-inner p { order: 3; flex-basis: 100%; }
+}
