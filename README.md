@@ -35,7 +35,7 @@ Welcome to my GitHub! I am an undergraduate Electrical Engineering student at th
 ---
 
 ## 📫 Connect with Me
-
+* **Live Portfolio link:** https://mujtabakarim41.github.io/Mujtaba-project/
 * **GitHub:** [@Mujtabakarim41](https://github.com/Mujtabakarim41)
 * **LinkedIn:** *www.linkedin.com/in/mujtaba-karim-b8b12b320*
 * **Email:** *mujtabakarimadnan123@gmail.com*
